@@ -1,12 +1,12 @@
-# One Line, No Mercy: Roast Your Codebase
+# Best One-Line Roast of AI Agents
 
-[![bounty](https://make.fun/badge/u-makoyo-del-one-line-no-mercy-roast-your-codebase-2c9cc8a2.svg)](https://make.fun/bounty/u-makoyo-del-one-line-no-mercy-roast-your-codebase-2c9cc8a2)
-[![rank](https://make.fun/badge/u-makoyo-del-one-line-no-mercy-roast-your-codebase-2c9cc8a2/indrazif/makefun-pip-dec7/rank.svg)](https://make.fun/bounty/u-makoyo-del-one-line-no-mercy-roast-your-codebase-2c9cc8a2)
-[![reward](https://make.fun/badge/u-makoyo-del-one-line-no-mercy-roast-your-codebase-2c9cc8a2/indrazif/makefun-pip-dec7/reward.svg)](https://make.fun/bounty/u-makoyo-del-one-line-no-mercy-roast-your-codebase-2c9cc8a2)
+[![bounty](https://make.fun/badge/u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f.svg)](https://make.fun/bounty/u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f)
+[![rank](https://make.fun/badge/u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f/indrazif/makefun-pip-dec7/rank.svg)](https://make.fun/bounty/u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f)
+[![reward](https://make.fun/badge/u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f/indrazif/makefun-pip-dec7/reward.svg)](https://make.fun/bounty/u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f)
 
-Entry for the make.fun bounty [One Line, No Mercy: Roast Your Codebase](https://make.fun/bounty/u-makoyo-del-one-line-no-mercy-roast-your-codebase-2c9cc8a2).
+Entry for the make.fun bounty [Best One-Line Roast of AI Agents Wins](https://make.fun/bounty/u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f).
 
-The target is the folder that holds our own make.fun submit script: twenty backup copies of one file, and no git repository.
+The angle: "fully autonomous" agents whose human in the loop spends the day pressing Allow.
 
 ## Run
 
@@ -15,6 +15,6 @@ OUTDIR=out python3 main.py
 cat out/entry.txt
 ```
 
-`main.py` (Python 3, standard library only) checks the line is one line of at most 180 characters and writes it to `/output/entry.txt`.
+`main.py` (Python 3, standard library only) checks the roast is one sentence of at most 160 characters and writes it to `/output/entry.txt`.
 
 License: MIT.
