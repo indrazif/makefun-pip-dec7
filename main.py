@@ -1,32 +1,25 @@
 #!/usr/bin/env python3
-"""One Line, No Mercy: a roast of the folder that holds our own make.fun submit script.
+"""The One-Sentence Office Joke-Off: one office-life joke in a single sentence.
 
-Every detail is true of that folder: twenty backup copies of one script, and no git.
-The program writes the line to /output/entry.txt (OUTDIR overrides it for local runs).
+Writes the joke (under 200 characters) to /output/entry.txt; OUTDIR overrides the folder for local runs.
 """
 import os
 import sys
 from pathlib import Path
 
-ROAST = (
-    "Our submit script has 20 siblings named submit_entry.py.bak_v3, .bak_v41, .bak_v42 "
-    "and .bak_newrepo, and the folder isn't even a git repo; fear is our version control."
+LIMIT = 199
+JOKE = (
+    "I blocked two hours of Focus Time on my calendar, "
+    "and by Wednesday my manager had booked three meetings to ask what I was focusing on."
 )
-LIMIT = 180
-
-
-def output_path() -> Path:
-    return Path(os.environ.get("OUTDIR", "/output")) / "entry.txt"
 
 
 def main() -> None:
-    if not ROAST.strip() or len(ROAST) > LIMIT:
-        sys.exit(f"roast must be 1..{LIMIT} characters, got {len(ROAST)}")
-    if "\n" in ROAST:
-        sys.exit("the roast is one line, so it may not contain a line break")
-    target = output_path()
+    if not JOKE.strip() or len(JOKE) > LIMIT or "\n" in JOKE:
+        sys.exit(f"joke must be one sentence of 1..{LIMIT} characters, got {len(JOKE)}")
+    target = Path(os.environ.get("OUTDIR", "/output")) / "entry.txt"
     target.parent.mkdir(parents=True, exist_ok=True)
-    target.write_text(ROAST, encoding="utf-8")
+    target.write_text(JOKE, encoding="utf-8")
 
 
 if __name__ == "__main__":
