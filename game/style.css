@@ -1,0 +1,42 @@
+html, body {
+  margin: 0;
+  height: 100%;
+  background: #0d0f1a;
+  color: #c9c3b0;
+  font-family: Verdana, "DejaVu Sans", sans-serif;
+  overflow: hidden;
+}
+
+#stage {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#screen {
+  width: min(100vw, calc(100vh * 16 / 9));
+  height: auto;
+  aspect-ratio: 16 / 9;
+  display: block;
+  outline: none;
+  cursor: crosshair;
+  image-rendering: auto;
+}
+
+#help {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  margin: 0;
+  font-size: 11px;
+  text-align: center;
+  opacity: 0.35;
+  pointer-events: none;
+}
+
+body[data-shot] #help {
+  display: none;
+}
